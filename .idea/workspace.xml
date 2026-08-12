@@ -6,7 +6,9 @@
   <component name="ChangeListManager">
     <list default="true" id="9761fbd3-a1f7-4c82-a0f1-e71101d3b52c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/privacy/+page.svelte" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/privacy/+page.svelte" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/data/navbar.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/data/navbar.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/i18n/de.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/i18n/de.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/i18n/en.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/i18n/en.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -91,6 +93,18 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "MaximilianHeinrich"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/MaximilianHeinrich/MaximilianHeinrich.github.io.git",
+    "accountId": "c80e11ef-ca4d-4c59-96b3-f592471eade1"
+  }
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
@@ -100,58 +114,58 @@
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0000000000370866" />
-      <entry key="M2" value="1.0000196073650949" />
-      <entry key="M5" value="1.0714763166530725" />
-      <entry key="M10" value="2.5732466152280202" />
-      <entry key="M15" value="6.439560856899547" />
-      <entry key="M30" value="29.06908203406583" />
-      <entry key="H1" value="91.40788278633379" />
-      <entry key="H2" value="197.49377647595063" />
-      <entry key="H4" value="322.24524778463376" />
-      <entry key="D1" value="533.7888534511884" />
-      <entry key="W1" value="589.0213570223533" />
+      <entry key="S5" value="1.0000000516981005" />
+      <entry key="S10" value="1.0005515526924922" />
+      <entry key="S30" value="1.3103387635091097" />
+      <entry key="S60" value="2.562235701647462" />
+      <entry key="M2" value="4.527285771855358" />
+      <entry key="M5" value="6.811538652778669" />
+      <entry key="M10" value="9.095851608672264" />
+      <entry key="M15" value="12.977565086374039" />
+      <entry key="M30" value="34.96044498621517" />
+      <entry key="H1" value="96.440425992525" />
+      <entry key="H2" value="202.37190591533522" />
+      <entry key="H4" value="327.7181122675151" />
+      <entry key="D1" value="541.0940661282496" />
+      <entry key="W1" value="596.9118869526801" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="4.310641109940763E-147" />
-      <entry key="S10" value="8.045450236771788E-74" />
-      <entry key="S30" value="9.18349608655669E-25" />
-      <entry key="S60" value="1.878839516276337E-12" />
-      <entry key="M2" value="2.7708959165375644E-6" />
-      <entry key="M5" value="0.016357859383612908" />
-      <entry key="M10" value="0.38274647947235435" />
-      <entry key="M15" value="1.2872258430751782" />
-      <entry key="M30" value="5.940401542446995" />
-      <entry key="H1" value="18.21292250045828" />
-      <entry key="H2" value="41.51984179178325" />
-      <entry key="H4" value="72.19172604421726" />
-      <entry key="D1" value="128.20178275734864" />
-      <entry key="W1" value="143.26562292863903" />
+      <entry key="S5" value="9.339746561596191E-157" />
+      <entry key="S10" value="1.1842597407297886E-78" />
+      <entry key="S30" value="2.250644575595565E-26" />
+      <entry key="S60" value="2.9412986339713104E-13" />
+      <entry key="M2" value="1.096339168733271E-6" />
+      <entry key="M5" value="0.011289022994484284" />
+      <entry key="M10" value="0.317962679570856" />
+      <entry key="M15" value="1.1375348550287372" />
+      <entry key="M30" value="5.584326255929987" />
+      <entry key="H1" value="17.6586350120633" />
+      <entry key="H2" value="40.883158000046315" />
+      <entry key="H4" value="71.63607759492196" />
+      <entry key="D1" value="128.03679465670442" />
+      <entry key="W1" value="143.23926919396567" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.1312145854528834" />
-      <entry key="MS500" value="0.6661874125460109" />
-      <entry key="S2" value="0.9034395641939209" />
-      <entry key="S5" value="0.9601954468427211" />
-      <entry key="S10" value="0.9798956305866054" />
-      <entry key="S30" value="0.9932531255878161" />
-      <entry key="S60" value="0.9966208535171267" />
-      <entry key="M2" value="0.9983313133720556" />
-      <entry key="M5" value="1.0870436887469368" />
-      <entry key="M10" value="2.954424959675258" />
-      <entry key="M15" value="7.723891684758692" />
-      <entry key="M30" value="35.00330939495511" />
-      <entry key="H1" value="109.61116414951142" />
-      <entry key="H2" value="239.00262921392965" />
-      <entry key="H4" value="394.4275685823805" />
-      <entry key="D1" value="661.9879129445833" />
-      <entry key="W1" value="732.2865470645265" />
+      <entry key="MS100" value="0.9075191553171609" />
+      <entry key="MS500" value="0.9807790039885513" />
+      <entry key="S2" value="0.9951597218200828" />
+      <entry key="S5" value="0.9980611215703054" />
+      <entry key="S10" value="0.9995802518877877" />
+      <entry key="S30" value="1.3096268296426374" />
+      <entry key="S60" value="2.5609693996519445" />
+      <entry key="M2" value="4.52587955519043" />
+      <entry key="M5" value="6.821817341294527" />
+      <entry key="M10" value="9.412240089206117" />
+      <entry key="M15" value="14.112350894238482" />
+      <entry key="M30" value="40.53886667430557" />
+      <entry key="H1" value="114.08966170912674" />
+      <entry key="H2" value="243.24421724431613" />
+      <entry key="H4" value="399.3448438563101" />
+      <entry key="D1" value="669.1281388219005" />
+      <entry key="W1" value="740.1507230246879" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -177,34 +191,35 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/max/Documents/Coding/JavaScript/MaximilianHeinrich.github.io/src/routes/certificates&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;yarn&quot;,
-    &quot;npm.build.executor&quot;: &quot;Run&quot;,
-    &quot;npm.deploy.executor&quot;: &quot;Run&quot;,
-    &quot;npm.dev.executor&quot;: &quot;Run&quot;,
-    &quot;prettierjs.PrettierConfiguration.Package&quot;: &quot;/home/max/Documents/Coding/JavaScript/MaximilianHeinrich.github.io/node_modules/prettier&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.github.copilot.settings.customization.CustomizationConfigurable&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;/home/max/Documents/Coding/JavaScript/MaximilianHeinrich.github.io/node_modules/typescript/lib&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/home/max/Documents/astro-narrow",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "yarn",
+    "npm.build.executor": "Run",
+    "npm.deploy.executor": "Run",
+    "npm.dev.executor": "Run",
+    "prettierjs.PrettierConfiguration.Package": "/home/max/Documents/Coding/JavaScript/MaximilianHeinrich.github.io/node_modules/prettier",
+    "settings.editor.selected.configurable": "com.github.copilot.settings.customization.CustomizationConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "/home/max/Documents/Coding/JavaScript/MaximilianHeinrich.github.io/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/routes/certificates" />
@@ -309,7 +324,9 @@
       <workItem from="1780999719284" duration="706000" />
       <workItem from="1783328685946" duration="856000" />
       <workItem from="1783358187196" duration="7931000" />
-      <workItem from="1785496097233" duration="2021000" />
+      <workItem from="1785496097233" duration="2657000" />
+      <workItem from="1785878828971" duration="18000" />
+      <workItem from="1786535794720" duration="421000" />
     </task>
     <servers />
   </component>
