@@ -1,4 +1,4 @@
-import{a as w,b as p,c as E,d as f,f as m,h as S,j as z,N as k,l as I,n as v}from"../chunks/scheduler.67af04f3.js";import{S as A,i as R,b as h,d as u,m as l,a as g,t as c,e as b}from"../chunks/index.21a8c324.js";import{C as N}from"../chunks/CommonPage.d8a37d8b.js";import{L as W}from"../chunks/Legal.5739ddb9.js";import{C as G}from"../chunks/Credits.8e5e256c.js";const T="Privacy Policy";function B(d){let n,t=`<h1>Datenschutz­erklärung</h1> <h2>1. Datenschutz auf einen Blick</h2> <h3>Allgemeine Hinweise</h3> <p>Die folgenden Hinweise geben einen einfachen Überblick darüber,
+import{a as w,b as m,c as p,d as f,f as E,h as S,j as z,N as I,l as k,n as v}from"../chunks/scheduler.67af04f3.js";import{S as A,i as N,b as d,d as l,m as g,a as o,t as c,e as b}from"../chunks/index.21a8c324.js";import{C as R}from"../chunks/CommonPage.d8a37d8b.js";import{L as G}from"../chunks/Legal.5739ddb9.js";import{C as W}from"../chunks/Credits.8e5e256c.js";const V="Privacy Policy";function B(h){let n,t=`<h1>Datenschutz­erklärung</h1> <h2>1. Datenschutz auf einen Blick</h2> <h3>Allgemeine Hinweise</h3> <p>Die folgenden Hinweise geben einen einfachen Überblick darüber,
 		was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind
 		alle Daten, mit denen Sie persönlich identifiziert werden können. Ausführliche Informationen zum
 		Thema Datenschutz entnehmen Sie unserer unter diesem Text aufgeführten
@@ -38,6 +38,10 @@ import{a as w,b as p,c as E,d as f,f as m,h as S,j as z,N as k,l as I,n as v}fro
 		Weisungen in Bezug auf diese Daten befolgen.</p> <p>Wir setzen folgende(n) Hoster ein:</p> <p>GitHub, Inc.<br/>
 			88 Colin P. Kelly Jr. Street<br/>
 			San Francisco, CA 94107<br/>
+			USA<br/> <br/>
+			Netlify, Inc.<br/>
+			101 2nd Street<br/>
+			San Francisco, CA 94105<br/>
 			USA</p> <h2>3. Allgemeine Hinweise und Pflicht­informationen</h2> <h3>Datenschutz</h3> <p>Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr
 		ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den gesetzlichen
 		Datenschutzvorschriften sowie dieser Datenschutzerklärung.</p> <p>Wenn Sie diese Website benutzen,
@@ -49,7 +53,8 @@ import{a as w,b as p,c as E,d as f,f as m,h as S,j as z,N as k,l as I,n as v}fro
 		dem Zugriff durch Dritte ist nicht möglich.</p> <h3>Hinweis zur verantwortlichen Stelle</h3> <p>Die verantwortliche Stelle für die Datenverarbeitung auf
 		dieser Website ist:</p> <p>Maximilian Andreas Heinrich<br/>
 		Lessingstraße 11<br/>
-		Königsbrunn, 86343</p> <p>Telefon: 4917632147803<br/>
+		Königsbrunn, 86343<br/>
+		Deutschland</p> <p>Telefon: 017632147803<br/>
 			E-Mail: kontakt@maximilianheinrich.com</p> <p>Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen
 			über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten (z. B. Namen, E-Mail-
 			Adressen o. Ä.) entscheidet.</p> <h3>Speicherdauer</h3> <p>Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer
@@ -71,27 +76,15 @@ import{a as w,b as p,c as E,d as f,f as m,h as S,j as z,N as k,l as I,n as v}fro
 		rechtlichen Verpflichtung erforderlich sind, auf Grundlage von Art. 6 Abs. 1 lit. c DSGVO. Die Datenverarbeitung
 		kann ferner auf Grundlage unseres berechtigten Interesses nach Art. 6 Abs. 1 lit. f DSGVO erfolgen. Über die
 		jeweils im Einzelfall einschlägigen Rechtsgrundlagen wird in den folgenden Absätzen dieser
-		Datenschutzerklärung informiert.</p> <h3>Hinweis zur Datenweitergabe in datenschutzrechtlich nicht sichere Drittstaaten sowie die Weitergabe an US-
-			Unternehmen, die nicht DPF-zertifiziert sind</h3> <p>Wir verwenden unter anderem Tools von Unternehmen mit
-		Sitz in datenschutzrechtlich nicht sicheren Drittstaaten sowie US-Tools, deren Anbieter nicht nach dem EU-US-Data
-		Privacy Framework (DPF) zertifiziert sind. Wenn diese Tools aktiv sind, können Ihre personenbezogene Daten
-		in diese Staaten übertragen und dort verarbeitet werden. Wir weisen darauf hin, dass in datenschutzrechtlich
-		unsicheren Drittstaaten kein mit der EU vergleichbares Datenschutzniveau garantiert werden kann.</p> <p>Wir
-		weisen darauf hin, dass die USA als sicherer Drittstaat grundsätzlich ein mit der EU vergleichbares
-		Datenschutzniveau aufweisen. Eine Datenübertragung in die USA ist danach zulässig, wenn der
-		Empfänger eine Zertifizierung unter dem „EU-US Data Privacy Framework“ (DPF) besitzt oder
-		über geeignete zusätzliche Garantien verfügt. Informationen zu Übermittlungen an
-		Drittstaaten einschließlich der Datenempfänger finden Sie in dieser
-		Datenschutzerklärung.</p><h3>Empfänger von personenbezogenen Daten</h3> <p>Im Rahmen
-		unserer Geschäftstätigkeit arbeiten wir mit verschiedenen externen Stellen zusammen. Dabei ist
-		teilweise auch eine Übermittlung von personenbezogenen Daten an diese externen Stellen erforderlich. Wir
-		geben personenbezogene Daten nur dann an externe Stellen weiter, wenn dies im Rahmen einer
-		Vertragserfüllung erforderlich ist, wenn wir gesetzlich hierzu verpflichtet sind (z. B. Weitergabe von
-		Daten an Steuerbehörden), wenn wir ein berechtigtes Interesse nach Art. 6 Abs. 1 lit. f DSGVO an der
-		Weitergabe haben oder wenn eine sonstige Rechtsgrundlage die Datenweitergabe erlaubt. Beim Einsatz von
-		Auftragsverarbeitern geben wir personenbezogene Daten unserer Kunden nur auf Grundlage eines gültigen
-		Vertrags über Auftragsverarbeitung weiter. Im Falle einer gemeinsamen Verarbeitung wird ein Vertrag
-		über gemeinsame Verarbeitung geschlossen.</p> <h3>Widerruf Ihrer Einwilligung zur Datenverarbeitung</h3> <p>Viele Datenverarbeitungsvorgänge sind
+		Datenschutzerklärung informiert.</p> <h3>Empfänger von personenbezogenen Daten</h3> <p>Im Rahmen unserer Geschäftstätigkeit
+		arbeiten wir mit verschiedenen externen Stellen zusammen. Dabei ist teilweise auch eine Übermittlung von
+		personenbezogenen Daten an diese externen Stellen erforderlich. Wir geben personenbezogene Daten nur dann an
+		externe Stellen weiter, wenn dies im Rahmen einer Vertragserfüllung erforderlich ist, wenn wir gesetzlich
+		hierzu verpflichtet sind (z. B. Weitergabe von Daten an Steuerbehörden), wenn wir ein berechtigtes
+		Interesse nach Art. 6 Abs. 1 lit. f DSGVO an der Weitergabe haben oder wenn eine sonstige Rechtsgrundlage die
+		Datenweitergabe erlaubt. Beim Einsatz von Auftragsverarbeitern geben wir personenbezogene Daten unserer
+		Kunden nur auf Grundlage eines gültigen Vertrags über Auftragsverarbeitung weiter. Im Falle einer
+		gemeinsamen Verarbeitung wird ein Vertrag über gemeinsame Verarbeitung geschlossen.</p> <h3>Widerruf Ihrer Einwilligung zur Datenverarbeitung</h3> <p>Viele Datenverarbeitungsvorgänge sind
 		nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung
 		jederzeit widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom
 		Widerruf unberührt.</p> <h3>Widerspruchsrecht gegen die Datenerhebung in besonderen Fällen sowie gegen Direktwerbung (Art. 21
@@ -145,7 +138,11 @@ import{a as w,b as p,c as E,d as f,f as m,h as S,j as z,N as k,l as I,n as v}fro
 		Seitenbetreiber senden, eine SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen
 		Sie daran, dass die Adresszeile des Browsers von „http://“ auf „https://“ wechselt und
 		an dem Schloss-Symbol in Ihrer Browserzeile.</p> <p>Wenn die SSL- bzw. TLS-Verschlüsselung aktiviert ist,
-		können die Daten, die Sie an uns übermitteln, nicht von Dritten mitgelesen werden.</p> <h2>4. Datenerfassung auf dieser Website</h2> <h3>Cookies</h3> <p>Unsere Internetseiten verwenden so genannte „Cookies“. Cookies sind kleine
+		können die Daten, die Sie an uns übermitteln, nicht von Dritten mitgelesen werden.</p> <h3>Widerspruch gegen Werbe-E-Mails</h3> <p>Der Nutzung von im Rahmen der Impressumspflicht
+		veröffentlichten Kontaktdaten zur Übersendung von nicht ausdrücklich angeforderter Werbung
+		und Informationsmaterialien wird hiermit widersprochen. Die Betreiber der Seiten behalten sich ausdrücklich
+		rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-E-Mails,
+		vor.</p> <h2>4. Datenerfassung auf dieser Website</h2> <h3>Cookies</h3> <p>Unsere Internetseiten verwenden so genannte „Cookies“. Cookies sind kleine
 		Datenpakete und richten auf Ihrem Endgerät keinen Schaden an. Sie werden entweder vorübergehend
 		für die Dauer einer Sitzung (Session-Cookies) oder dauerhaft (permanente Cookies) auf Ihrem Endgerät
 		gespeichert. Session-Cookies werden nach Ende Ihres Besuchs automatisch gelöscht. Permanente Cookies
@@ -180,59 +177,35 @@ import{a as w,b as p,c as E,d as f,f as m,h as S,j as z,N as k,l as I,n as v}fro
 		übersandten Daten verbleiben bei uns, bis Sie uns zur Löschung auffordern, Ihre Einwilligung zur
 		Speicherung widerrufen oder der Zweck für die Datenspeicherung entfällt (z. B. nach
 		abgeschlossener Bearbeitung Ihres Anliegens). Zwingende gesetzliche Bestimmungen – insbesondere
-		gesetzliche Aufbewahrungsfristen – bleiben unberührt.</p> <h2>5. Soziale Medien</h2> <h3>Facebook</h3> <p>Auf dieser Website sind Elemente des sozialen Netzwerks Facebook integriert. Anbieter
-		dieses Dienstes ist die Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland. Die erfassten
-		Daten werden nach Aussage von Facebook jedoch auch in die USA und in andere Drittländer
-		übertragen.</p> <p>Eine Übersicht über die Facebook Social-Media-Elemente finden Sie hier: <a href="https://developers.facebook.com/docs/plugins/?locale=de_DE" target="_blank" rel="noopener
-noreferrer">https://developers.facebook.com/docs/plugins/?locale=de_DE</a>.</p> <p>Wenn das Social-Media-
-		Element aktiv ist, wird eine direkte Verbindung zwischen Ihrem Endgerät und dem Facebook-Server
-		hergestellt. Facebook erhält dadurch die Information, dass Sie mit Ihrer IP-Adresse diese Website besucht
-		haben. Wenn Sie den Facebook „Like-Button“ anklicken, während Sie in Ihrem Facebook-
-		Account eingeloggt sind, können Sie die Inhalte dieser Website auf Ihrem Facebook-Profil verlinken. Dadurch
-		kann Facebook den Besuch dieser Website Ihrem Benutzerkonto zuordnen. Wir weisen darauf hin, dass wir als
-		Anbieter der Seiten keine Kenntnis vom Inhalt der übermittelten Daten sowie deren Nutzung durch Facebook
-		erhalten. Weitere Informationen hierzu finden Sie in der Datenschutzerklärung von Facebook unter: <a href="https://de-de.facebook.com/privacy/explanation" target="_blank" rel="noopener noreferrer">https://de-
-			de.facebook.com/privacy/explanation</a>.</p> <p>Die Nutzung dieses Dienstes erfolgt auf Grundlage Ihrer
-		Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG. Die Einwilligung ist jederzeit
-		widerrufbar.</p> <p>Soweit mit Hilfe des hier beschriebenen Tools personenbezogene Daten auf unserer Website
-		erfasst und an Facebook weitergeleitet werden, sind wir und die Meta Platforms Ireland Limited, Merrion Road
-		Dublin 4, Dublin, D04 X2K5, Irland gemeinsam für diese Datenverarbeitung verantwortlich (Art. 26 DSGVO).
-		Die gemeinsame Verantwortlichkeit beschränkt sich dabei ausschließlich auf die Erfassung der Daten
-		und deren Weitergabe an Facebook. Die nach der Weiterleitung erfolgende Verarbeitung durch Facebook ist nicht
-		Teil der gemeinsamen Verantwortung. Die uns gemeinsam obliegenden Verpflichtungen wurden in einer
-		Vereinbarung über gemeinsame Verarbeitung festgehalten. Den Wortlaut der Vereinbarung finden Sie unter:
-		<a href="https://www.facebook.com/legal/controller_addendum" target="_blank" rel="noopener
-noreferrer">https://www.facebook.com/legal/controller_addendum</a>. Laut dieser Vereinbarung sind wir
-		für die Erteilung der Datenschutzinformationen beim Einsatz des Facebook-Tools und für die
-		datenschutzrechtlich sichere Implementierung des Tools auf unserer Website verantwortlich. Für die
-		Datensicherheit der Facebook-Produkte ist Facebook verantwortlich. Betroffenenrechte (z. B.
-		Auskunftsersuchen) hinsichtlich der bei Facebook verarbeiteten Daten können Sie direkt bei Facebook
-		geltend machen. Wenn Sie die Betroffenenrechte bei uns geltend machen, sind wir verpflichtet, diese an Facebook
-		weiterzuleiten.</p> <p>Die Datenübertragung in die USA wird auf die Standardvertragsklauseln der EU-
-		Kommission gestützt. Details finden Sie hier: <a href="https://www.facebook.com/legal/EU_data_transfer_addendum" target="_blank" rel="noopener
-noreferrer">https://www.facebook.com/legal/EU_data_transfer_addendum</a>, <a href="https://de-
-de.facebook.com/help/566994660333381" target="_blank" rel="noopener noreferrer">https://de-
-			de.facebook.com/help/566994660333381</a> und <a href="https://www.facebook.com/policy.php" target="_blank" rel="noopener noreferrer">https://www.facebook.com/policy.php</a>.</p> <p>Das Unternehmen verfügt über eine Zertifizierung nach dem „EU-US Data Privacy
-			Framework“ (DPF). Der DPF ist ein Übereinkommen zwischen der Europäischen Union und den
-			USA, der die Einhaltung europäischer Datenschutzstandards bei Datenverarbeitungen in den USA
-			gewährleisten soll. Jedes nach dem DPF zertifizierte Unternehmen verpflichtet sich, diese
-			Datenschutzstandards einzuhalten. Weitere Informationen hierzu erhalten Sie vom Anbieter unter folgendem Link:
-			<a href="https://www.dataprivacyframework.gov/participant/4452" target="_blank" rel="noopener
-noreferrer">https://www.dataprivacyframework.gov/participant/4452</a>.</p> <h2>6. Plugins und Tools</h2> <h3>Google Fonts (lokales Hosting)</h3> <p>Diese Seite nutzt zur einheitlichen Darstellung von Schriftarten so
+		gesetzliche Aufbewahrungsfristen – bleiben unberührt.</p> <h2>5. Newsletter</h2> <h3>Newsletter­daten</h3> <p>Wenn Sie den auf der Website angebotenen Newsletter beziehen
+		möchten, benötigen wir von Ihnen eine E-Mail-Adresse sowie Informationen, welche uns die
+		Überprüfung gestatten, dass Sie der Inhaber der angegebenen E-Mail-Adresse sind und mit dem
+		Empfang des Newsletters einverstanden sind. Weitere Daten werden nicht bzw. nur auf freiwilliger Basis erhoben.
+		Diese Daten verwenden wir ausschließlich für den Versand der angeforderten Informationen und geben
+		diese nicht an Dritte weiter.</p> <p>Die Verarbeitung der in das Newsletteranmeldeformular eingegebenen Daten
+		erfolgt ausschließlich auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Die erteilte Einwilligung zur
+		Speicherung der Daten, der E-Mail-Adresse sowie deren Nutzung zum Versand des Newsletters können Sie
+		jederzeit widerrufen, etwa über den „Austragen“-Link im Newsletter. Die
+		Rechtmäßigkeit der bereits erfolgten Datenverarbeitungsvorgänge bleibt vom Widerruf
+		unberührt.</p> <p>Die von Ihnen zum Zwecke des Newsletter-Bezugs bei uns hinterlegten Daten werden von
+		uns bis zu Ihrer Austragung aus dem Newsletter bei uns bzw. dem Newsletterdiensteanbieter gespeichert und nach
+		der Abbestellung des Newsletters oder nach Zweckfortfall aus der Newsletterverteilerliste gelöscht. Wir
+		behalten uns vor, E-Mail-Adressen aus unserem Newsletterverteiler nach eigenem Ermessen im Rahmen unseres
+		berechtigten Interesses nach Art. 6 Abs. 1 lit. f DSGVO zu löschen oder zu sperren.</p> <p>Daten, die zu
+		anderen Zwecken bei uns gespeichert wurden, bleiben hiervon unberührt.</p> <p>Nach Ihrer Austragung aus
+		der Newsletterverteilerliste wird Ihre E-Mail-Adresse bei uns bzw. dem Newsletterdiensteanbieter ggf. in einer
+		Blacklist gespeichert, sofern dies zur Verhinderung künftiger Mailings erforderlich ist. Die Daten aus der
+		Blacklist werden nur für diesen Zweck verwendet und nicht mit anderen Daten zusammengeführt. Dies
+		dient sowohl Ihrem Interesse als auch unserem Interesse an der Einhaltung der gesetzlichen Vorgaben beim
+		Versand von Newslettern (berechtigtes Interesse im Sinne des Art. 6 Abs. 1 lit. f DSGVO). Die Speicherung in der
+		Blacklist ist zeitlich nicht befristet. <strong>Sie können der Speicherung widersprechen, sofern Ihre
+			Interessen unser berechtigtes Interesse überwiegen.</strong></p> <h2>6. Plugins und Tools</h2> <h3>Google Fonts (lokales Hosting)</h3> <p>Diese Seite nutzt zur einheitlichen Darstellung von Schriftarten so
 		genannte Google Fonts, die von Google bereitgestellt werden. Die Google Fonts sind lokal installiert. Eine
 		Verbindung zu Servern von Google findet dabei nicht statt.</p> <p>Weitere Informationen zu Google Fonts finden
 		Sie unter <a href="https://developers.google.com/fonts/faq" target="_blank" rel="noopener
 noreferrer">https://developers.google.com/fonts/faq</a> und in der Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener
-noreferrer">https://policies.google.com/privacy?hl=de</a>.</p> <h3>Font Awesome</h3> <p>Diese Seite nutzt zur einheitlichen Darstellung von Schriftarten und Symbolen Font
-		Awesome. Anbieter ist die Fonticons, Inc., 6 Porter Road Apartment 3R, Cambridge, Massachusetts, USA.</p> <p>Beim Aufruf einer Seite lädt Ihr Browser die benötigten Fonts in ihren Browsercache, um Texte,
-			Schriftarten und Symbole korrekt anzuzeigen. Zu diesem Zweck muss der von Ihnen verwendete Browser
-			Verbindung zu den Servern von Font Awesome aufnehmen. Hierdurch erlangt Font Awesome Kenntnis
-			darüber, dass über Ihre IP-Adresse diese Website aufgerufen wurde. Die Nutzung von Font Awesome
-			erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Wir haben ein berechtigtes Interesse an der einheitlichen
-			Darstellung des Schriftbildes auf unserer Website. Sofern eine entsprechende Einwilligung abgefragt wurde, erfolgt
-			die Verarbeitung ausschließlich auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG,
-			soweit die Einwilligung die Speicherung von Cookies oder den Zugriff auf Informationen im Endgerät des
-			Nutzers (z. B. Device-Fingerprinting) im Sinne des TDDDG umfasst. Die Einwilligung ist jederzeit
-			widerrufbar.</p> <p>Wenn Ihr Browser Font Awesome nicht unterstützt, wird eine Standardschrift von
-		Ihrem Computer genutzt.</p> <p>Weitere Informationen zu Font Awesome finden Sie und in der
-		Datenschutzerklärung von Font Awesome unter: <a href="https://fontawesome.com/privacy" target="_blank" rel="noopener noreferrer">https://fontawesome.com/privacy</a>.</p> <p>Quelle: <a href="https://www.e-recht24.de">https://www.e-recht24.de</a></p>`;return{c(){n=S("div"),n.innerHTML=t,this.h()},l(r){n=z(r,"DIV",{class:!0,["data-svelte-h"]:!0}),k(n)!=="svelte-14kbdqe"&&(n.innerHTML=t),this.h()},h(){I(n,"class","privacy svelte-1brlxs8")},m(r,a){f(r,n,a)},p:v,d(r){r&&m(n)}}}function V(d){let n,t,r,a,s,o;return n=new N({props:{title:T,$$slots:{default:[B]},$$scope:{ctx:d}}}),r=new W({}),s=new G({}),{c(){h(n.$$.fragment),t=p(),h(r.$$.fragment),a=p(),h(s.$$.fragment)},l(e){u(n.$$.fragment,e),t=E(e),u(r.$$.fragment,e),a=E(e),u(s.$$.fragment,e)},m(e,i){l(n,e,i),f(e,t,i),l(r,e,i),f(e,a,i),l(s,e,i),o=!0},p(e,[i]){const D={};i&1&&(D.$$scope={dirty:i,ctx:e}),n.$set(D)},i(e){o||(g(n.$$.fragment,e),g(r.$$.fragment,e),g(s.$$.fragment,e),o=!0)},o(e){c(n.$$.fragment,e),c(r.$$.fragment,e),c(s.$$.fragment,e),o=!1},d(e){e&&(m(t),m(a)),b(n,e),b(r,e),b(s,e)}}}class P extends A{constructor(n){super(),R(this,n,null,V,w,{})}}export{P as component};
+noreferrer">https://policies.google.com/privacy?hl=de</a>.</p> <h3>Font Awesome (lokales Hosting)</h3> <p>Diese Seite nutzt zur einheitlichen Darstellung von Schriftarten
+		Font Awesome. Font Awesome ist lokal installiert. Eine Verbindung zu Servern von Fonticons, Inc. findet dabei nicht
+		statt.</p> <p>Weitere Informationen zu Font Awesome finden Sie in der Datenschutzerklärung für Font
+		Awesome unter: <a href="https://fontawesome.com/privacy" target="_blank" rel="noopener
+noreferrer">https://fontawesome.com/privacy</a>.</p> <p>Quelle: <a href="https://www.e-recht24.de">https://www.e-recht24.de</a></p>`;return{c(){n=S("div"),n.innerHTML=t,this.h()},l(r){n=z(r,"DIV",{class:!0,["data-svelte-h"]:!0}),I(n)!=="svelte-kqf89r"&&(n.innerHTML=t),this.h()},h(){k(n,"class","privacy svelte-1brlxs8")},m(r,a){f(r,n,a)},p:v,d(r){r&&E(n)}}}function T(h){let n,t,r,a,s,u;return n=new R({props:{title:V,$$slots:{default:[B]},$$scope:{ctx:h}}}),r=new G({}),s=new W({}),{c(){d(n.$$.fragment),t=m(),d(r.$$.fragment),a=m(),d(s.$$.fragment)},l(e){l(n.$$.fragment,e),t=p(e),l(r.$$.fragment,e),a=p(e),l(s.$$.fragment,e)},m(e,i){g(n,e,i),f(e,t,i),g(r,e,i),f(e,a,i),g(s,e,i),u=!0},p(e,[i]){const D={};i&1&&(D.$$scope={dirty:i,ctx:e}),n.$set(D)},i(e){u||(o(n.$$.fragment,e),o(r.$$.fragment,e),o(s.$$.fragment,e),u=!0)},o(e){c(n.$$.fragment,e),c(r.$$.fragment,e),c(s.$$.fragment,e),u=!1},d(e){e&&(E(t),E(a)),b(n,e),b(r,e),b(s,e)}}}class L extends A{constructor(n){super(),N(this,n,null,T,w,{})}}export{L as component};
