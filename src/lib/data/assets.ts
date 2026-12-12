@@ -119,6 +119,7 @@ const Assets = {
 	Brain: a('brain.svg'),
 	Police: a('police.svg'),
 	Jugend_Debattiert: a('Jugend_debattiert.svg'),
+	IIMB: a('IIM_Bangalore_Logo.svg')
 };
 
 export default Assets;

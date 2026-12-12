@@ -102,15 +102,23 @@ export interface Experience<S extends string = string> extends Omit<Project<S>, 
 	topics?: string[];
 }
 
+export type EducationStatus = 'in-progress' | 'completed';
+
 export interface Education<S extends string = string> extends Item<S> {
 	organization: string;
 	location: string;
 	period: {
-		from: Date;
+		from?: Date;
 		to?: Date;
 		expected?: Date;
+		precision?: 'day' | 'month' | 'year';
 	};
 	subjects: Array<string>;
 	degree: string;
 	classification: string;
+	status?: EducationStatus;
+	metadata?: Array<{ label: string; value: string }>;
+	links?: Link[];
+	// Only set this if the entire card should navigate to this destination.
+	primaryLink?: Link;
 }

@@ -39,7 +39,7 @@
 </style>
 
 <div class="legal-footer">
-	<a href="/imprint" class="legal-link">Imprint</a>
+	<a href="/imprint" class="legal-link">Impressum</a>
 	<span>·</span>
-	<a href="/privacy" class="legal-link">Privacy</a>
+	<a href="/privacy" class="legal-link">Datenschutz</a>
 </div>

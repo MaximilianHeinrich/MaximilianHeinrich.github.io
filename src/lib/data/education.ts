@@ -1,49 +1,76 @@
 import Assets from './assets';
 import type { Education } from '../types';
 
-export const items: Array<Education> = [
+export const iimbCourse: Education = {
+	slug: 'financial-accounting',
+	name: 'Financial Accounting and Analysis',
+	degree: 'Financial Accounting and Analysis',
+	organization: 'Indian Institute of Management Bangalore',
+	classification: 'Online-Weiterbildung',
+	location: 'Online · edX',
+	logo: Assets.IIMB,
+	period: {
+		from: new Date(2026, 11),
+		expected: new Date(2027, 2),
+		precision: 'month'
+	},
+	status: 'in-progress',
+	shortDescription: 'Englischsprachiger Onlinekurs zu den Grundlagen des Rechnungswesens, dem Aufbau von Jahresabschlüssen und deren finanzwirtschaftlicher Analyse.',
+	description: '',
+	subjects: ['Rechnungswesen', 'Jahresabschlüsse', 'Finanzanalyse'],
+	links: [
+		{
+			to: 'https://www.edx.org/learn/financial-accounting/indian-institute-of-management-bangalore-financial-accounting-and-analysis',
+			label: 'Informationen zum Kurs',
+			newTab: true
+		}
+	]
+};
+
+export const items: Education[] = [
 	{
-		degree: 'education.high-school.degree',
-		description: 'education.high-school.description',
-		location: 'education.high-school.location',
-		logo: Assets.GymKoe,
-		name: 'education.high-school.name',
-		organization: 'education.high-school.organization',
-		period: { from: new Date(2027, 5) },
-		shortDescription: 'education.high-school.shortDescription',
 		slug: 'a-level',
-		subjects: ['education.high-school.subjects'],
-		classification: 'education.classification-types.a-level'
-	},
-	{
-		degree: 'education.nyif.degree',
-		description: '',
-		location: 'education.nyif.location',
-		logo: Assets.NYIF,
-		name: '',
-		organization: 'education.nyif.organization',
-		period: { from: new Date(2026, 4) },
-		shortDescription: '',
-		slug: 'nyif',
-		subjects: ['education.nyif.subjects'],
-		classification: 'education.classification-types.certification'
-	},
-	{
-		degree: 'education.mit.degree',
-		description: '',
-		location: 'education.mit.location',
-		logo: Assets.MIT,
-		name: '',
-		organization: 'education.mit.organization',
+		name: 'Allgemeine Hochschulreife',
+		degree: 'Allgemeine Hochschulreife',
+		organization: 'Gymnasium Königsbrunn',
+		classification: 'Schulbildung',
+		location: 'Königsbrunn, Deutschland',
+		logo: Assets.GymKoe,
 		period: {
-			from: new Date(2026, 4),
-			expected: new Date(2026, 7)
+			expected: new Date(2027, 5),
+			precision: 'year'
 		},
 		shortDescription: '',
-		slug: 'macroeconomics',
-		subjects: ['education.mit.subjects'],
-		classification: 'education.classification-types.certification'
+		description: '',
+		subjects: ['Mathematik', 'Deutsch', 'Englisch', 'Informatik', 'Wirtschaft und Recht']
+	},
+
+	iimbCourse,
+
+	{
+		slug: 'nyif',
+		name: 'Essential Career Skills for Investment Banking and Finance',
+		degree: 'Essential Career Skills for Investment Banking and Finance',
+		organization: 'New York Institute of Finance',
+		classification: 'Kurszertifikat',
+		location: 'Online · edX',
+		logo: Assets.NYIF,
+		period: {
+			to: new Date(2026, 4),
+			precision: 'month'
+		},
+		status: 'completed',
+		shortDescription: '',
+		description: '',
+		subjects: ['Investment Banking', 'Finance'],
+		links: [
+			{
+				to: 'https://courses.edx.org/certificates/d2adcf935601453f91a3d6fbc556a3e0',
+				label: 'Zertifikat verifizieren',
+				newTab: true
+			}
+		]
 	}
 ];
 
-export const title = 'Education';
+export const title = 'nav.education';

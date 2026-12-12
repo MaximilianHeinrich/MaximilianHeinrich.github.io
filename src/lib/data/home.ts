@@ -18,10 +18,8 @@ export const links: Array<{ platform: Platform; link: string }> = [
 		platform: Platform.Email,
 		link: 'kontakt@maximilianheinrich.com'
 	},
-	{
-		platform: Platform.Portfolio,
-		link: '/'
-	}
+	// {
+	// 	platform: Platform.Portfolio,
+	// 	link: '/'
+	// }
 ];
-
-export const skills = getSkills('java', 'c++', 'kotlin', 'spring', 'ktor', 'postgres', 'mysql', 'mongodb', 'redis', 'json', 'yaml');

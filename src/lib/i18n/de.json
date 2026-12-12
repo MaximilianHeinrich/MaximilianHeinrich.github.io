@@ -1,6 +1,6 @@
 {
 	"nav": {
-		"skillset": "Fähigkeiten",
+		"skillset": "Fachliches Profil",
 		"projects": "Projekte",
 		"experience": "Erfahrung",
 		"education": "Bildung",
@@ -8,7 +8,7 @@
 		"blog": "Blog"
 	},
 	"home": {
-		"description": "Ich bin ein Gymnasiast aus Bayern und beschäftige mich mit Finanzen, Wirtschaft und Kapitalmärkten. Ich enwickele dabei einen strukturierten, analytischen Ansatz zur Interpretation von Daten, zur Identifizierung wichtiger Werttreiber und zur Bildung von Anlageperspektiven. Großen Wert lege ich dabei auf kontinuierliches Lernen."
+		"description": "Ich bin Gymnasiast aus Bayern und interessiere mich für rechtliche und wirtschaftliche Zusammenhänge. Neben meiner schulischen Ausbildung beschäftige ich mich derzeit mit den Grundlagen des Steuerrechts und des Rechnungswesens. \n\nAuf dieser Website dokumentiere ich meinen bisherigen Bildungsweg, meine fachlichen Interessen und eigenständigen Projekte."
 	},
 	"skills": {
 		"financial-statements": "Grundlegendes Verständnis von Finanzberichten (GuV, Bilanz, Cashflow)",
