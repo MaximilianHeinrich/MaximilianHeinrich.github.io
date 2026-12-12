@@ -5,7 +5,7 @@
 	import LegalLinks from '@components/Legal/Legal.svelte';
 	import Credits from '@components/Credits/Credits.svelte';
 
-	const title = 'Imprint';
+	const title = 'Impressum';
 
 	const contact = {
 		name: 'Maximilian Andreas Heinrich',
@@ -34,9 +34,9 @@
 			{contact.city}
 		</p>
 
-		<h2 class="text-left text-[1.3em] font-semibold p-t-20px">Contact</h2>
+		<h2 class="text-left text-[1.3em] font-semibold p-t-20px">Kontakt</h2>
 		<p class="text-[var(--tertiary-text)] text-left text-[1.05em] font-light leading-relaxed p-y-5px">
-			Telephone:
+			Telefon:
 			<a
 				class="decoration-none text-[var(--accent-text)]"
 				href={`tel:${contact.phone}`}
@@ -53,7 +53,7 @@
 		</p>
 
 		<p class="text-[var(--tertiary-text)] text-left text-[0.95em] font-light p-t-15px">
-			Source:
+			Quelle:
 			<a
 				class="decoration-none text-[var(--accent-text)]"
 				href={contact.source}

@@ -1,3 +1,3 @@
 export const data = './pdf/privacy.pdf';
 
-export const title = 'Privacy Policy';
+export const title = 'Datenschutz';
