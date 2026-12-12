@@ -100,7 +100,8 @@ export const items: ProfileEntry[] = [
         category: 'methods',
         logo: Assets.Search,
         monochromeIcon: true,
-        description: 'Eigenständige Bearbeitung einer wissenschaftlichen Fragestellung im W-Seminar Informatik; Gegenüberstellung theoretischer Vorhersagen und experimenteller Ergebnisse.'
+        description: 'Eigenständige Bearbeitung einer wissenschaftlichen Fragestellung im W-Seminar Informatik; Gegenüberstellung theoretischer Vorhersagen und experimenteller Ergebnisse.',
+				evidence: { to: '/projects', label: 'Zum Projekt', newTab: true }
     }),
     defineEntry({
         slug: 'data-analysis',

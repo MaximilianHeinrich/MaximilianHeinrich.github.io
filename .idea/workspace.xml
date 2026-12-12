@@ -5,13 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9761fbd3-a1f7-4c82-a0f1-e71101d3b52c" name="Changes" comment="Update privacy policy">
+      <change afterPath="$PROJECT_DIR$/src/lib/md/projects/Quantenkryptographie.de.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/data/education.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/data/education.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/data/navbar.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/data/navbar.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/components/ProjectCard/ProjectCard.svelte" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/components/ProjectCard/ProjectCard.svelte" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/data/projects.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/data/projects.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/lib/data/skills.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/data/skills.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/i18n/de.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/i18n/de.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/skills/+page.svelte" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/skills/+page.svelte" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/skills/[slug]/+page.svelte" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/skills/[slug]/+page.svelte" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/routes/projects/+page.svelte" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/projects/+page.svelte" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/routes/projects/[slug]/+page.svelte" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/projects/[slug]/+page.svelte" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -113,61 +113,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.8467485424395549" />
-      <entry key="MS500" value="2.047100364324466" />
-      <entry key="S2" value="2.632907860296323" />
-      <entry key="S5" value="3.373281612967986" />
-      <entry key="S10" value="3.9666188776790023" />
-      <entry key="S30" value="4.590713723200646" />
-      <entry key="S60" value="4.840770158505661" />
-      <entry key="M2" value="5.166757766865596" />
-      <entry key="M5" value="6.1771592738389876" />
-      <entry key="M10" value="8.335251229865214" />
-      <entry key="M15" value="11.066649743952652" />
-      <entry key="M30" value="22.631593252145027" />
-      <entry key="H1" value="62.59737660266094" />
-      <entry key="H2" value="157.41860285456494" />
-      <entry key="H4" value="293.3254056290654" />
-      <entry key="D1" value="556.3188263466129" />
-      <entry key="W1" value="629.595136892149" />
+      <entry key="MS100" value="1.0000008594994187" />
+      <entry key="MS500" value="1.061213768599183" />
+      <entry key="S2" value="1.4974578000230583" />
+      <entry key="S5" value="1.795712625763683" />
+      <entry key="S10" value="2.3035379394210693" />
+      <entry key="S30" value="4.775353597580095" />
+      <entry key="S60" value="6.889608582639875" />
+      <entry key="M2" value="8.59353313196399" />
+      <entry key="M5" value="9.969796616842324" />
+      <entry key="M10" value="11.076040369276525" />
+      <entry key="M15" value="12.601208789551979" />
+      <entry key="M30" value="20.3682606951677" />
+      <entry key="H1" value="51.58223372758386" />
+      <entry key="H2" value="137.84970360245788" />
+      <entry key="H4" value="274.33491032104934" />
+      <entry key="D1" value="557.4120457625809" />
+      <entry key="W1" value="638.9811945785268" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0733038531199874E-27" />
-      <entry key="MS500" value="4.037797526836899E-6" />
-      <entry key="S2" value="0.04482663453634054" />
-      <entry key="S5" value="0.2888114811360899" />
-      <entry key="S10" value="0.5374118356866453" />
-      <entry key="S30" value="0.8130222974503506" />
-      <entry key="S60" value="0.9019778716872959" />
-      <entry key="M2" value="0.9686244106253239" />
-      <entry key="M5" value="1.2982844631960255" />
-      <entry key="M10" value="2.158783273266502" />
-      <entry key="M15" value="3.178352763572314" />
-      <entry key="M30" value="6.562323368560017" />
-      <entry key="H1" value="15.43347059763219" />
-      <entry key="H2" value="36.27855758740529" />
-      <entry key="H4" value="68.64442944102669" />
-      <entry key="D1" value="136.02661110922892" />
-      <entry key="W1" value="155.43009813200086" />
+      <entry key="MS100" value="1.2342137660421048E-256" />
+      <entry key="MS500" value="6.580790681813146E-52" />
+      <entry key="S2" value="1.6016570116532048E-13" />
+      <entry key="S5" value="7.617769152132266E-6" />
+      <entry key="S10" value="0.0027600306433321104" />
+      <entry key="S30" value="0.14027210079713753" />
+      <entry key="S60" value="0.37452917216298803" />
+      <entry key="M2" value="0.6119902293811794" />
+      <entry key="M5" value="0.8290293379465874" />
+      <entry key="M10" value="1.0689998391803641" />
+      <entry key="M15" value="1.503346281435219" />
+      <entry key="M30" value="3.7388247418697556" />
+      <entry key="H1" value="11.012715215957316" />
+      <entry key="H2" value="30.236466941229324" />
+      <entry key="H4" value="62.62749147457342" />
+      <entry key="D1" value="134.60457305387558" />
+      <entry key="W1" value="156.03170173709105" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0594723688583774" />
-      <entry key="MS500" value="1.7458020079640106" />
-      <entry key="S2" value="2.5722999638824846" />
-      <entry key="S5" value="3.591773882682173" />
-      <entry key="S10" value="4.455093973769452" />
-      <entry key="S30" value="5.382266967281239" />
-      <entry key="S60" value="5.730682017583457" />
-      <entry key="M2" value="6.1279609360460405" />
-      <entry key="M5" value="7.470279851438038" />
-      <entry key="M10" value="10.489564010075838" />
-      <entry key="M15" value="14.240641315325915" />
-      <entry key="M30" value="29.18912788809201" />
-      <entry key="H1" value="78.02421781194356" />
-      <entry key="H2" value="193.68849596317733" />
-      <entry key="H4" value="361.961386966231" />
-      <entry key="D1" value="692.3426318311894" />
-      <entry key="W1" value="785.0247773690264" />
+      <entry key="MS100" value="0.9138321483598632" />
+      <entry key="MS500" value="1.0408597670892672" />
+      <entry key="S2" value="1.4878133942005605" />
+      <entry key="S5" value="1.7866084970917928" />
+      <entry key="S10" value="2.2739163745731346" />
+      <entry key="S30" value="4.851484235610649" />
+      <entry key="S60" value="7.21141062236559" />
+      <entry key="M2" value="9.171301736944297" />
+      <entry key="M5" value="10.78271291414896" />
+      <entry key="M10" value="12.136210382332779" />
+      <entry key="M15" value="14.098010707575966" />
+      <entry key="M30" value="24.102126558670403" />
+      <entry key="H1" value="62.589159097133496" />
+      <entry key="H2" value="168.07844160191055" />
+      <entry key="H4" value="336.9544437129938" />
+      <entry key="D1" value="692.0138008384807" />
+      <entry key="W1" value="795.0124309310279" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -333,7 +333,7 @@
       <workItem from="1786888518530" duration="11000" />
       <workItem from="1786888544669" duration="3000" />
       <workItem from="1786895703416" duration="5000" />
-      <workItem from="1797073184198" duration="5990000" />
+      <workItem from="1797073184198" duration="7640000" />
     </task>
     <task id="LOCAL-00001" summary="Update privacy policy">
       <option name="closed" value="true" />
