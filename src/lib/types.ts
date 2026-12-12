@@ -79,10 +79,27 @@ export interface Publication<S extends string = string> extends Item<S> {
 	language: Array<Language<S>>;
 }
 
-export interface Experience<S extends string = string> extends Project<S> {
+export interface Experience<S extends string = string> extends Omit<Project<S>, 'period'> {
 	company: string;
-	location: string;
-	contract: ContractType;
+	location?: string;
+
+	contract?: ContractType;
+
+	period?: {
+		from: Date;
+		to?: Date;
+		ongoing?: boolean;
+		precision?: 'day' | 'month' | 'year';
+	};
+
+	metadata?: Array<{
+		label: string;
+		value: string;
+	}>;
+
+	highlights?: string[];
+
+	topics?: string[];
 }
 
 export interface Education<S extends string = string> extends Item<S> {

@@ -1,62 +1,70 @@
 <script lang="ts">
 	import ExperienceCard from '$lib/components/ExperienceCard/ExperienceCard.svelte';
+	import CommonPage from '$lib/components/CommonPage.svelte';
 	import UIcon from '$lib/components/Icon/UIcon.svelte';
-	import SearchPage from '$lib/components/SearchPage.svelte';
 	import { items, title } from '@data/experience';
-	import type { Experience } from '$lib/types';
-	import { isBlank } from '@riadh-adrani/utils';
 	import LegalLinks from '@components/Legal/Legal.svelte';
 	import Credits from '@components/Credits/Credits.svelte';
-
-	import { t } from 'svelte-i18n';
-
-	let result: Array<Experience> = [...items];
-
-	const onSearch = (e: CustomEvent<{ search: string }>) => {
-		const query = e.detail.search;
-
-		if (isBlank(query)) {
-			result = items;
-			return;
-		}
-
-		result = items.filter(
-			(it) =>
-				it.name.toLowerCase().includes(query) ||
-				it.company.toLowerCase().includes(query) ||
-				it.description.toLowerCase().includes(query)
-		);
-	};
 </script>
 
-<SearchPage title={$t('nav.experience')} on:search={onSearch}>
-	<div class="col items-center relative mt-10 flex-1">
-		{#if result.length === 0}
-			<div class="p-5 col-center gap-3 m-y-auto text-[var(--accent-text)] flex-1">
-				<UIcon icon="i-carbon-development" classes="text-3.5em" />
-				<p class="font-300">{$t("content.not-found")}</p>
+<CommonPage {title}>
+	<div class="experience-list">
+		<p class="introduction">
+			Praktische Erfahrungen, schulisches Engagement und Wettbewerbsteilnahmen.
+		</p>
+
+		{#if items.length === 0}
+			<div class="p-10 flex flex-col items-center gap-3 text-[var(--accent-text)]">
+				<UIcon icon="i-carbon-development" classes="text-4xl opacity-60" />
+				<p class="text-sm font-light">Derzeit sind keine Einträge vorhanden.</p>
 			</div>
 		{:else}
-			<div
-				class="w-[0.5px] hidden lg:flex top-0 bottom-0 py-50px bg-[var(--border)] absolute rounded"
-			/>
-			{#each result as job, index (job.slug)}
-				<div
-					class={`flex ${
-						index % 2 !== 0 ? 'flex-row' : 'flex-row-reverse'
-					} relative items-center w-full my-[10px]`}
-				>
-					<div class="flex-1 hidden lg:flex" />
-					<div class="hidden lg:inline p-15px bg-[var(--main)] rounded">
-						<UIcon icon="i-carbon-condition-point" classes="" />
-					</div>
-					<div class="flex-1 col items-stretch">
-						<ExperienceCard experience={job} />
-					</div>
+			{#each items as experience, index (experience.slug)}
+				<div class="experience-entry" style:--entry-delay={`${Math.min(index, 4) * 80}ms`}>
+					<ExperienceCard {experience} />
 				</div>
 			{/each}
 		{/if}
 	</div>
-</SearchPage>
+</CommonPage>
+
 <LegalLinks />
 <Credits />
+
+<style>
+    .experience-list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+        max-width: 768px;
+        margin: 24px auto 0;
+        box-sizing: border-box;
+    }
+
+    .introduction {
+        margin: 0 0 8px;
+        color: var(--accent-text);
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .experience-entry {
+        min-width: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        .experience-entry {
+            animation: reveal-entry 500ms cubic-bezier(0.22, 1, 0.36, 1) var(--entry-delay) backwards;
+        }
+    }
+
+    @keyframes reveal-entry {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+        .experience-list { margin-top: 16px; gap: 16px; }
+    }
+</style>

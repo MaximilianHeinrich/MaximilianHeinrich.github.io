@@ -117,6 +117,8 @@ const Assets = {
 	Scale: a('scale.svg'),
 	Search: a('search.svg'),
 	Brain: a('brain.svg'),
+	Police: a('police.svg'),
+	Jugend_Debattiert: a('Jugend_debattiert.svg'),
 };
 
 export default Assets;
