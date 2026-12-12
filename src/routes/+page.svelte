@@ -44,6 +44,8 @@
 				<img
 					src={`${base}/imgs/portrait-transparent.webp`}
 					alt={`Porträt von ${name} ${lastName}`}
+					width="1333"
+					height="2000"
 					loading="eager"
 				/>
 			</div>

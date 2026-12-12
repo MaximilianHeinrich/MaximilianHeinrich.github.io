@@ -45,7 +45,7 @@ export const items: Array<Experience> = [
 		slug: 'jugend-debattiert',
 
 		company: 'Jugend debattiert',
-		name: 'Teilnahme am Debattierwettbewerb',
+		name: 'Schulsieg des Debattierwettbewerbs',
 		type: 'Schülerwettbewerb',
 
 		period: {

@@ -52,7 +52,7 @@
 			href={`${base}/`}
 			class="nav-menu-left decoration-none w-auto md:w-150px lg:w-auto row flex flex-row items-center cursor-pointer px-4 text-[var(--secondary-text)] self-stretch hover:bg-[color:var(--main-hover)]"
 		>
-			<UIcon icon="i-carbon-chart-line" classes="text-2em" />
+			<span class="brand-monogram" aria-hidden="true">MH</span>
 			<span
 				class="ml-2 text-md font-bold hidden md:inline overflow-hidden whitespace-nowrap text-ellipsis"
 				>{HOME.name} {HOME.lastName}
@@ -185,6 +185,38 @@
 </div>
 
 <style lang="scss">
+  .brand-monogram {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: auto;
+    height: 28px;
+    margin-right: 10px;
+
+    font-family: var(--title-f);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1;
+
+    color: var(--main-text);
+    opacity: 0.85;
+
+    transition: opacity 250ms ease;
+  }
+
+  .nav-menu-left:hover .brand-monogram {
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .brand-monogram {
+      transition: none;
+    }
+  }
+
 	.nav-menu {
 		display: flex;
 		justify-content: center;
