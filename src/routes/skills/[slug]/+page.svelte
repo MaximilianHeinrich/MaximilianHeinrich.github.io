@@ -1,119 +1,63 @@
 <script lang="ts">
-	import { title } from '@data/skills';
-	import * as projects from '@data/projects';
-	import * as experiences from '@data/experience';
+    import { base } from '$app/paths';
+    import { title, type ProfileEntry } from '@data/skills';
+    import * as projects from '@data/projects';
+    import * as experiences from '@data/experience';
+    import CommonPage from '$lib/components/CommonPage.svelte';
+    import LegalLinks from '@components/Legal/Legal.svelte';
+    import Credits from '@components/Credits/Credits.svelte';
 
-	import { base } from '$app/paths';
-	import { resolveAsset, isDark } from '$lib/data/assets';
-
-	import type { Skill } from '$lib/types';
-
-	import MainTitle from '$lib/components/MainTitle/MainTitle.svelte';
-	import CardDivider from '$lib/components/Card/CardDivider.svelte';
-	import CardLogo from '$lib/components/Card/CardLogo.svelte';
-	import Markdown from '$lib/components/Markdown.svelte';
-	import TabTitle from '$lib/components/TabTitle.svelte';
-	import Chip from '$lib/components/Chip/Chip.svelte';
-	import Banner from '$lib/components/Banner/Banner.svelte';
-	import UIcon from '$lib/components/Icon/UIcon.svelte';
-
-	import { t } from 'svelte-i18n'
-
-	type Related = {
-		display: string;
-		name: string;
-		img: string;
-		type: 'projects' | 'experience';
-		url: string;
-	};
-
-	export let data: { skill?: Skill };
-
-	const getRelatedProjects = (): Array<Related> => {
-		const out: Array<Related> = [];
-
-		const skill = data.skill;
-
-		if (!skill) {
-			return [];
-		}
-
-		projects.items.forEach((item) => {
-			if (item.skills.some((tech) => tech.slug === skill.slug)) {
-				out.push({
-					img: resolveAsset(item.logo, $isDark),
-					display: `${item.name} (${item.type})`,
-					name: item.name,
-					type: 'projects',
-					url: `/projects/${item.slug}`
-				});
-			}
-		});
-
-		experiences.items.forEach((item) => {
-			if (item.skills.some((tech) => tech.slug === skill.slug)) {
-				out.push({
-					img: resolveAsset(item.logo, $isDark),
-					display: `${item.name} @ ${item.company}`,
-					name: item.name,
-					type: 'experience',
-					url: `ski`
-				});
-			}
-		});
-
-		return out;
-	};
-
-	$: computedTitle = data.skill ? `${data.skill.name} - ${title}` : title;
-
-	$: related = data.skill ? getRelatedProjects() : [];
+    export let data: { skill?: ProfileEntry };
+    const href = (to: string) => to.startsWith('/') && !to.startsWith('//') ? `${base}${to}` : to;
+    $: related = data.skill ? [
+        ...projects.items.filter((item) => item.skills.some((skill) => skill.slug === data.skill?.slug))
+            .map((item) => ({ name: item.name, to: `/projects/${item.slug}` })),
+        ...experiences.items.filter((item) => item.skills.some((skill) => skill.slug === data.skill?.slug))
+            .map((item) => ({ name: item.name, to: `/experience/${item.slug}` }))
+    ] : [];
 </script>
 
-<TabTitle title={computedTitle} />
+<CommonPage {title}>
+    <div class="detail">
+        <a class="link" href={`${base}/skills${data.skill ? `#${data.skill.slug}` : ''}`}>← Zurück zum Profil</a>
+        {#if data.skill}
+            <article>
+                <p class="category">{data.skill.category.name}</p>
+                <h2>{data.skill.name}</h2>
+                {#if data.skill.context}<p class="context">{data.skill.context}</p>{/if}
+                <p class="description">{data.skill.description}</p>
+                {#if data.skill.topics?.length}<p class="context">{data.skill.topics.join(' · ')}</p>{/if}
+                {#if data.skill.evidence}
+                    <a class="link" href={href(data.skill.evidence.to)} target={data.skill.evidence.newTab ? '_blank' : undefined} rel={data.skill.evidence.newTab ? 'noopener noreferrer' : undefined}>
+                        {data.skill.evidence.label} <span aria-hidden="true">{data.skill.evidence.newTab ? '↗' : '→'}</span>
+                    </a>
+                {/if}
+            </article>
+            {#if related.length}
+                <section class="related">
+                    <h3>Verwandte Arbeiten und Erfahrungen</h3>
+                    {#each related as item (item.to)}<a class="link" href={href(item.to)}>{item.name} →</a>{/each}
+                </section>
+            {/if}
+        {:else}
+            <p class="context">Dieser Profileintrag ist nicht mehr verfügbar.</p>
+        {/if}
+    </div>
+</CommonPage>
+<LegalLinks />
+<Credits />
 
-<div class="pb-10 overflow-x-hidden col flex-1">
-	{#if data.skill === undefined}
-		<div class="p-5 col-center gap-3 m-y-auto text-[var(--accent-text)]">
-			<UIcon icon="i-carbon-software-resource-cluster" classes="text-3.5em" />
-			<p class="font-300">Could not load skill data.</p>
-		</div>
-	{:else}
-		<div class="flex flex-col items-center overflow-x-hidden">
-			<Banner img={resolveAsset(data.skill.logo, $isDark)}>
-				<MainTitle>{data.skill.name}</MainTitle>
-			</Banner>
-			<div class="pt-3 pb-1 overflow-x-hidden w-full">
-				<div class="px-10px m-y-5">
-					{#if data.skill.description}
-						<Markdown content={data.skill.description ?? 'This place is yet to be filled...'} />
-					{:else}
-						<div class="p-5 col-center gap-3 m-y-auto text-[var(--border)]">
-							<UIcon icon="i-carbon-text-font" classes="text-3.5em" />
-							<p class="font-300">No description</p>
-						</div>
-					{/if}
-				</div>
-			</div>
-			<div class="self-stretch mb-2">
-				<CardDivider />
-			</div>
-			<div class="flex flex-row gap-1 self-stretch flex-wrap ">
-				<div class="px-10px">
-					{#each related as item}
-						<Chip
-							classes="inline-flex flex-row items-center justify-center"
-							on:click={(event) => {
-        event.preventDefault();
-        event.stopPropagation();
-       }}
-						>
-							<CardLogo src={item.img} alt={item.name} radius={'0px'} size={15} classes="mr-2" />
-							<span class="text-[0.9em]">{item.display}</span>
-						</Chip>
-					{/each}
-				</div>
-			</div>
-		</div>
-	{/if}
-</div>
+<style>
+    .detail { width: 100%; max-width: 768px; margin: 24px auto 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 26px; }
+    article { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; border-top: 1px solid var(--border); padding-top: 22px; }
+    h2 { margin: 0; font-size: 25px; font-weight: 500; line-height: 1.4; color: var(--text); letter-spacing: -.025em; overflow-wrap: anywhere; }
+    .category, .context { margin: 0; font-size: 12px; line-height: 1.65; color: var(--accent-text); }
+    .category { text-transform: uppercase; letter-spacing: .1em; }
+    .description { margin: 0; max-width: 76ch; font-size: 15px; line-height: 1.85; color: var(--text); opacity: .85; }
+    .link { align-self: flex-start; color: var(--accent-text); font-size: 13px; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+    .link:hover, .link:focus-visible { color: var(--text); text-decoration-color: currentColor; }
+    .link:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+    .related { display: flex; flex-direction: column; gap: 12px; border-top: 1px solid var(--border); padding-top: 20px; }
+    .related h3 { margin: 0; font-size: 16px; font-weight: 500; color: var(--text); }
+    @media (max-width: 600px) { .detail { margin-top: 16px; } h2 { font-size: 21px; } }
+</style>

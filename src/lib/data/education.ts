@@ -15,16 +15,22 @@ export const iimbCourse: Education = {
 		precision: 'month'
 	},
 	status: 'in-progress',
-	shortDescription: 'Englischsprachiger Onlinekurs zu den Grundlagen des Rechnungswesens, dem Aufbau von Jahresabschlüssen und deren finanzwirtschaftlicher Analyse.',
+	shortDescription:
+		'Englischsprachiger Onlinekurs zu den Grundlagen des Rechnungswesens, dem Aufbau von Jahresabschlüssen und deren finanzwirtschaftlicher Analyse.',
 	description: '',
 	subjects: ['Rechnungswesen', 'Jahresabschlüsse', 'Finanzanalyse'],
-	links: [
-		{
-			to: 'https://www.edx.org/learn/financial-accounting/indian-institute-of-management-bangalore-financial-accounting-and-analysis',
-			label: 'Informationen zum Kurs',
-			newTab: true
-		}
-	]
+	// links: [
+	// 	{
+	// 		to: 'https://www.edx.org/learn/financial-accounting/indian-institute-of-management-bangalore-financial-accounting-and-analysis',
+	// 		label: 'Informationen zum Kurs',
+	// 		newTab: true
+	// 	}
+	// ]
+	primaryLink: {
+		to: 'https://www.edx.org/learn/financial-accounting/indian-institute-of-management-bangalore-financial-accounting-and-analysis',
+		label: 'Informationen zum Kurs',
+		newTab: true
+	}
 };
 
 export const items: Education[] = [
