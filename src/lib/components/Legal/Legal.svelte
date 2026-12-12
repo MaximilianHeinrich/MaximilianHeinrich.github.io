@@ -9,13 +9,13 @@
         gap: 10px;
         font-size: 0.65rem;
         color: var(--tertiary-text);
-        opacity: 0.2;
+        opacity: 0.75;
         z-index: 50;
         transition: opacity 0.2s ease;
     }
 
     .legal-footer:hover {
-        opacity: 0.4;
+        opacity: 1;
     }
 
     .legal-link {

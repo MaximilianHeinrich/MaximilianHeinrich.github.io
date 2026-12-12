@@ -367,3 +367,15 @@ body {
 		}
 	}
 }
+
+@property --portrait-center {
+	syntax: '<color>';
+	inherits: false;
+	initial-value: #A6A19A;
+}
+
+@property --portrait-edge {
+	syntax: '<color>';
+	inherits: false;
+	initial-value: #68645F;
+}
