@@ -1,4 +1,4 @@
-import{A as e}from"./assets.2ad650fe.js";import{g as n}from"./skills.2ed84dbd.js";import"./paths.e8a66785.js";const i=`In folgender Arbeit soll sich mit der praktischen Umsetzung und Bewertung
+import{A as e}from"./assets.27d09062.js";import{g as n}from"./skills.b4740a7a.js";import"./paths.8d5acfad.js";const i=`In folgender Arbeit soll sich mit der praktischen Umsetzung und Bewertung
 informationstheoretisch sicherer Kommunikation in ressourcenbeschränkten
 eingebetteten Systemen unter Verwendung quantenoptischer Entropiequellen
 befasst werden.
